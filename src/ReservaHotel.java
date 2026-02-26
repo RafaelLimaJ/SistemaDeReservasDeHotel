@@ -6,7 +6,7 @@ public class ReservaHotel {
     // Variáveis globais para serem usadas em todos os métodos
     static int contagemHospedes = 0;
     static Scanner scanner = new Scanner(System.in);
-    static Hospedes[] hospedesLista = new Hospedes[100];
+    static Hospedes[] hospedesLista = new Hospedes[10];
 
     public static void main(String[] args) {
         int escolha;
